@@ -141,10 +141,9 @@ Create a dictionary for a student with a name, marks in several subjects and a c
 
 **Practical objective:** Select suitable Python collections and write reusable functions to process grouped data.
 
-**Further reading**
+**GeeksforGeeks references**
 - [Python Lists](https://www.geeksforgeeks.org/python/python-list/)
 - [Python Dictionaries](https://www.geeksforgeeks.org/python/python-dictionary/)
 - [Python Functions](https://www.geeksforgeeks.org/python/python-functions/)
 - [List Comprehension](https://www.geeksforgeeks.org/python-list-comprehension/)
 - [Lambda, Map and Filter](https://www.geeksforgeeks.org/python/python-map-function/)
-- [Real Python: defining functions](https://realpython.com/defining-your-own-python-function/)
