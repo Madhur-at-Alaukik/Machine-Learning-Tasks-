@@ -112,8 +112,9 @@ Write a program that asks for five marks, stores them in a list and prints wheth
 
 **Practical objective:** Use Boolean expressions, conditional branches and loops to solve small decision-making and counting problems.
 
-**GeeksforGeeks references**
+**Further reading**
 - [Python If-Else](https://www.geeksforgeeks.org/python/python-if-else/)
 - [Python For Loops](https://www.geeksforgeeks.org/python/for-loops-in-python/)
 - [Python While Loop](https://www.geeksforgeeks.org/python/python-while-loop/)
 - [Break, Continue and Pass](https://www.geeksforgeeks.org/python/break-continue-and-pass-in-python/)
+- [Real Python: conditional logic and control flow](https://realpython.com/courses/basics-conditional-logic-control-flow/)
