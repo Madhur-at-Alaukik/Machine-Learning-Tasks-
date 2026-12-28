@@ -102,7 +102,8 @@ The goal today is not to memorize every AI term. It is to understand the journey
 
 **Practical objective:** Explain the main ML learning setups, identify features and targets, and run a basic Python program.
 
-**GeeksforGeeks references**
+**Further reading**
 - [AI vs. Machine Learning vs. Deep Learning](https://www.geeksforgeeks.org/artificial-intelligence/difference-between-artificial-intelligence-vs-machine-learning-vs-deep-learning/)
 - [Machine Learning Tutorial](https://www.geeksforgeeks.org/machine-learning/machine-learning/)
 - [Python Programming Language Tutorial](https://www.geeksforgeeks.org/python/python-programming-language-tutorial/)
+- [CPSC 330 introduction: framing an ML problem](https://ubc-cs.github.io/cpsc330-book/book/01_intro.html)
