@@ -118,9 +118,10 @@ Create a student-record program that reads a CSV file, handles a missing file gr
 
 **Practical objective:** Save and load structured data, handle expected errors, organize related code and track project changes.
 
-**GeeksforGeeks references**
+**Further reading**
 - [Python File Handling](https://www.geeksforgeeks.org/python/file-handling-python/)
 - [Python Exceptions](https://www.geeksforgeeks.org/python/python-exception-handling/)
 - [Python Classes and Objects](https://www.geeksforgeeks.org/python/python-classes-and-objects/)
 - [CSV in Python](https://www.geeksforgeeks.org/python/working-csv-files-python/)
 - [Git Tutorial](https://www.geeksforgeeks.org/git/git-tutorial/)
+- [Real Python: Python reference sheet](https://realpython.com/cheatsheets/python/)
