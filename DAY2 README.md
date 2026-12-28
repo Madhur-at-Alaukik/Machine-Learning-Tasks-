@@ -105,9 +105,8 @@ Write a marks calculator that asks for a student's name and marks in three subje
 
 **Practical objective:** Store values, identify common data types, accept input, perform calculations and format output.
 
-**Further reading**
+**GeeksforGeeks references**
 - [Python Variables](https://www.geeksforgeeks.org/python/python-variables/)
 - [Python Data Types](https://www.geeksforgeeks.org/python/python-data-types/)
 - [Python Operators](https://www.geeksforgeeks.org/python/python-operators/)
 - [Python Input and Output](https://www.geeksforgeeks.org/python/taking-input-in-python/)
-- [Real Python: variables](https://realpython.com/courses/variables-python/)
